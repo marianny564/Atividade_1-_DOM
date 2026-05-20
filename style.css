@@ -1,0 +1,11 @@
+#caixa-magica {
+    width: 200px;
+    height: 200px;
+    background-color: white;
+    margin: auto;
+    align-content: center;
+    border: 10px solid;
+    border-radius: 30px;
+    justify-content: center;
+    text-align: center;
+}
